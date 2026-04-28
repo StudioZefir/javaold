@@ -1,0 +1,7 @@
+MIDlet-Name: Gothic3
+MIDlet-Version: 1.0
+MIDlet-Vendor: Producent
+MIDlet-Jar-URL: Gothic3.jar
+MIDlet-Jar-Size: 420309
+MicroEdition-Profile: MIDP-2.0
+MicroEdition-Configuration: CLDC-1.1
